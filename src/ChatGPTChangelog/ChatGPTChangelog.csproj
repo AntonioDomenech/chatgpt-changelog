@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>ChatGPTChangelog</AssemblyName>
+    <Description>Offline, unofficial ChatGPT desktop changelog for Windows</Description>
+    <Company>ChatGPT Changelog contributors</Company>
+    <Product>ChatGPT Changelog (unofficial)</Product>
+    <Copyright>Copyright (c) 2026 ChatGPT Changelog contributors</Copyright>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <IsTrimmable>true</IsTrimmable>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="ChatGPTChangelog.Tests" />
+    <EmbeddedResource Include="../../LICENSE" LogicalName="ProjectLicense" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(RuntimeNotices)' != ''">
+    <EmbeddedResource Include="$(RuntimeNotices)/LICENSE.TXT" LogicalName="RuntimeLicense" />
+    <EmbeddedResource Include="$(RuntimeNotices)/THIRD-PARTY-NOTICES.TXT" LogicalName="RuntimeNotices" />
+  </ItemGroup>
+</Project>
