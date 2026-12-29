@@ -1,6 +1,12 @@
 # ChatGPT Changelog for Windows
 
-**Double-click one file after each ChatGPT update. Get one document you can ask an AI about.**
+ChatGPT Changelog compares versions of the ChatGPT desktop app on your PC to help you spot changes that release notes can leave out. You can check whether a setting moved to another section, a menu item got a new name, or a command now uses a different keyboard shortcut.
+
+**You get one searchable document with the old and new values side by side.** For example, the [sample report](examples/changes.md) shows a fictional “Night theme” setting moving from **General** to **Appearance**. If a change is only a clue, such as a button label appearing under a different internal name, the report flags that uncertainty.
+
+The first run lists the settings and shortcuts found in your current version. Run it again after an update to see what changed. The newest comparison appears first, with earlier comparisons below it. You can read the report yourself or give it to an AI and ask, “Which new settings should I try, and where can I find them?”
+
+## Download and requirements
 
 [Download ChatGPTChangelog.exe](https://github.com/AntonioDomenech/chatgpt-changelog/releases/latest/download/ChatGPTChangelog.exe) · [See a sample report](examples/changes.md) · [Releases and checksums](https://github.com/AntonioDomenech/chatgpt-changelog/releases)
 
